@@ -3,8 +3,6 @@
 Bryand LE - ASRBD EPSI Toulouse
 Environnement : Windows 11, WSL2 (Ubuntu), Docker Desktop
 
-Niveaux : Niveau 1 (cette page) · [Niveau 2](niveau2/README.md) · [Niveau 3](niveau3/README.md)
-
 ## But du TP
 Lancer WordPress et MySQL dans deux conteneurs sur un réseau Docker, avec des volumes, puis vérifier que les données restent après suppression des conteneurs.
 
@@ -49,7 +47,6 @@ docker logs -f db
 J'attends `ready for connections ... port: 3306` avant de lancer WordPress.
 
 ![](screenshots/04-mysql-logs.png)
-
 ![](screenshots/04b-mysql-ready.png)
 
 ## 4. WordPress
@@ -67,11 +64,8 @@ docker ps
 
 ## 5. Installation de WordPress
 ![](screenshots/07-wp-langue.png)
-
 ![](screenshots/08-wp-install.png)
-
 ![](screenshots/08b-wp-site.png)
-
 ![](screenshots/09-wp-dashboard.png)
 
 ## 6. Création d'un article
